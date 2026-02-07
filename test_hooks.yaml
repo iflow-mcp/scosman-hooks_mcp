@@ -1,0 +1,9 @@
+prompts:
+  - name: "test_guide.md"
+    description: "Guide for testing best practices in this library"
+    prompt: "This is a test prompt for HooksMCP"
+
+actions:
+  - name: "test_command"
+    description: "Run a simple test command"
+    command: "echo 'Hello from HooksMCP'"
